@@ -66,3 +66,4 @@ Discovery uses GPU acceleration for live simulation on supported graphics cards,
 Ansys and Ansys Discovery are trademarks of Ansys, Inc. This page is an independent quick-start reference for the 2024 R2 release and is not affiliated with or endorsed by Ansys, Inc.
 
 <!-- m:0b962b4516 -->
+
